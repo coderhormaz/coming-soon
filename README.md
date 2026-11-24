@@ -1,30 +1,33 @@
-# Coming Soon
+# Coming Soon Page
 
-A simple coming soon page — a single static page to put up while a site is still being built.
+A single-file "coming soon" landing page in plain HTML, CSS and JavaScript. Put it online while a website is still being built. It has a dark, animated design and needs no framework or build step.
 
-## Live Demo
-
-https://coming-soon-i7un.vercel.app/
+**Live demo:** https://coming-soon-i7un.vercel.app
 
 ## Features
 
-- Single static coming soon page
+- Everything is in one `index.html` file: markup, styles and script
+- Animated heading letters that react to the pointer
+- Soft background glow with a light parallax effect as the mouse moves
+- Film-grain texture made from an inline SVG, so there are no image files to host
 
-## Tech Stack
-
-- Plain HTML
-
-## Getting Started
-
-No build step or install is needed. Just open the page:
+## Getting started
 
 ```bash
-# open this file in a browser
-index.html
+git clone https://github.com/coderhormaz/coming-soon.git
+cd coming-soon
 ```
 
-Or host the folder on any static host (Vercel, Netlify, GitHub Pages, etc.).
+Open `index.html` in a browser. To publish it, upload the file to any static host such as Vercel, Netlify, Cloudflare Pages or GitHub Pages.
 
-## Notes
+To make it yours, change the heading text and the `<title>` in `index.html`.
 
-A small placeholder page, kept intentionally simple.
+## Possible improvements
+
+- Add a meta description and Open Graph tags, so shared links show a proper preview
+- Add a launch date, contact link or email sign-up
+- Respect the `prefers-reduced-motion` setting for visitors who turn animations off
+
+## Author
+
+Built by [Hormaz Daruwala](https://hormazdaruwala.com) ([@coderhormaz](https://github.com/coderhormaz)).
